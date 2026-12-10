@@ -131,6 +131,8 @@ window.CREDITS = [
     director: "Paul Kirrage", company: "Talent TV / GAG Productions", notes: "20 × 24-minute episodes, plus the original pilot, filmed at The London Studios for Challenge.", youtube: "" },
   { title: "Paradise Masters", role: "Line Producer", banner: "mj", category: "tv",
     director: "Tom Doherty", company: "Initial / Endemol UK", notes: "2 × 60-minute programmes for the USA, Canada and the UK, filmed in Costa Rica.", youtube: "" },
+  { title: "Paradise Poker", role: "Line Producer / Producer", banner: "mj", category: "tv",
+    company: "Endemol", youtube: "" },
   { title: "Isle of Wight Festival", role: "Line Producer", banner: "mj", category: "tv",
     director: "Matt Askem", company: "CC Lab for Channel 4", year: "2004", notes: "Live TV, broadcast over two nights via satellite.", youtube: "", query: "Isle of Wight Festival 2004 Channel 4" },
   { title: "MOBO Awards 2001", role: "Line Producer", banner: "mj", category: "tv",
