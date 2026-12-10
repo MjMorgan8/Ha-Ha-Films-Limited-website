@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ha Ha Films Limited · Mj Morgan — Producer &amp; Line Producer</title>
+  <meta name="description" content="The film, television, concert and music video work of Ha Ha Films Limited and producer Mj Morgan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top"><span class="brand-mark">HH</span><span>Ha Ha Films <em>Limited</em></span></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#awards">Awards</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Producer · Line Producer · Since 1994</p>
+      <h1>Ha Ha Films <span class="amp">&amp;</span> <em>Mj Morgan</em></h1>
+      <p class="lede">Three decades of concert films, documentaries, television, commercials, short films and music videos, from Madonna's Grammy-winning <em>Confessions Tour</em> to Hammer &amp; Tongs promos shot on 16mm.</p>
+      <div class="stats" id="stats"></div>
+      <a class="btn" href="#work">Explore the work</a>
+    </section>
+
+    <section id="work" class="work">
+      <div class="section-head">
+        <h2>The Work</h2>
+        <p>Choose a banner or a type of production. Select any title to watch it or read the credit.</p>
+      </div>
+
+      <div class="filters">
+        <div class="seg" role="group" aria-label="Banner" id="bannerFilter">
+          <button class="on" data-banner="all">All credits</button>
+          <button data-banner="haha">Ha Ha Films Limited</button>
+          <button data-banner="mj">Miss Mj Morgan</button>
+        </div>
+        <div class="chips" role="group" aria-label="Category" id="catFilter"></div>
+        <label class="search">
+          <span class="sr-only">Search credits</span>
+          <input id="q" type="search" placeholder="Search artist, title, director…">
+        </label>
+      </div>
+
+      <p class="count" id="count" aria-live="polite"></p>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section id="awards" class="awards">
+      <h2>Recognition</h2>
+      <div class="award-row">
+        <article><span class="laurel">Grammy Award</span><h3>Best Long Form Music Video</h3><p>Madonna, <em>The Confessions Tour: Live at Wembley</em>. Mj was Line Producer.</p></article>
+        <article><span class="laurel">Promax</span><h3>Best International Commercial (runner-up)</h3><p>Sky Christmas campaign for Sky Media.</p></article>
+        <article><span class="laurel">CADS</span><h3>Nomination</h3><p><em>The History of Iron Maiden Part 1: The Early Days</em>, a Ha Ha Films production.</p></article>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-text">
+        <h2>About</h2>
+        <p>Mj Morgan started in theatre on <em>42nd Street</em> at Drury Lane, then moved into film and television. Mj went on to produce music videos from the mid-1990s and has line-produced multicamera concert films and broadcast television since 2000, shooting on 35mm, Super 16, 3D, 4K and everything in between.</p>
+        <p>Mj has worked with crews of up to 150 in Georgia, France, Poland, Italy, Spain, China, Taiwan, Thailand, Russia, the United States, Argentina and Ecuador. Clients include Sky, Channel 4, BBC Worldwide, Discovery, Amazon, MTV, Disneyland Paris, Coca-Cola and BlackBerry.</p>
+        <p><strong>Ha Ha Films Limited</strong> is Mj's own production company. It is the home of the Nigel Kennedy films for EMI Classics, <em>The History of Iron Maiden</em>, <em>James Last Live at the Royal Albert Hall</em>, Yoshiki's world tour and the canal-touring musical <em>Grit of Life</em>.</p>
+        <p>Away from the edit suite, Mj has stage-managed for Glastonbury's Theatre &amp; Circus fields for more than 25 years. Mj also runs <a href="https://www.widgeontheatreboat.com" target="_blank" rel="noopener">Widgeon Theatreboat</a>, a touring venue on the British waterways.</p>
+      </div>
+      <aside class="about-card">
+        <h3>Two banners</h3>
+        <dl>
+          <dt><span class="tag haha">Ha Ha Films Limited</span></dt>
+          <dd>Productions made through Mj's own company.</dd>
+          <dt><span class="tag mj">Miss Mj Morgan</span></dt>
+          <dd>Productions Mj worked on freelance, as Producer, Line Producer or Production Manager for other companies.</dd>
+        </dl>
+      </aside>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Let's make something</h2>
+      <p>Producer · Line Producer · Production Executive. Available in the UK and internationally. Speaks French and intermediate Spanish.</p>
+      <a class="btn" href="mailto:mj.morgan8@gmail.com">mj.morgan8@gmail.com</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="yr"></span> Ha Ha Films Limited · Registered in England &amp; Wales No. 07570122</p>
+  </footer>
+
+  <dialog id="player" aria-labelledby="pTitle">
+    <button class="close" id="pClose" aria-label="Close">×</button>
+    <div class="frame" id="pFrame"></div>
+    <div class="pbody">
+      <span id="pTag" class="tag"></span>
+      <h3 id="pTitle"></h3>
+      <p id="pArtist" class="partist"></p>
+      <dl id="pMeta" class="pmeta"></dl>
+      <p id="pNotes"></p>
+      <p id="pAward" class="paward"></p>
+      <div class="plinks" id="pLinks"></div>
+    </div>
+  </dialog>
+
+  <script src="js/credits.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
