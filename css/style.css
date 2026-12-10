@@ -180,6 +180,9 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); color: var(--burgundy-700); }
 .contact { text-align: center; padding: clamp(3rem, 8vw, 6rem) 1rem; background: linear-gradient(180deg, var(--sand), var(--cream)); }
 .contact p { color: var(--taupe); max-width: 55ch; margin: 0 auto 2rem; }
 
+.contact-links { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; }
+.btn.ghost { background: none; border: 1px solid var(--rose-gold-deep); color: var(--burgundy-700); box-shadow: none; }
+
 footer { background: var(--burgundy-900); color: var(--taupe); text-align: center; font-size: .8rem; padding: 1.5rem 1rem; }
 
 /* Player dialog */
