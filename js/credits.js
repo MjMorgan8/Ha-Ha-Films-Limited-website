@@ -119,11 +119,11 @@ window.CREDITS = [
 
   /* ───────────── TV & ENTERTAINMENT ───────────── */
   { title: "Greatest Live Albums", role: "Producer (2 episodes)", banner: "mj", category: "tv",
-    company: "Lonesome Pine for Sky Arts", notes: "Produced two episodes of the six-part Sky Arts series.", youtube: "", query: "Sky Arts Greatest Live Albums" },
+    director: "Bob Smeaton / Benny Trickett", company: "Lonesome Pine for Sky Arts", notes: "Produced two episodes of the six-part Sky Arts series.", youtube: "", query: "Sky Arts Greatest Live Albums" },
   { title: "The Lexicon of Love — Live at the London Palladium", artist: "ABC", role: "Line Producer", banner: "mj", category: "tv",
     director: "Bob Smeaton", company: "Sky Arts", youtube: "" },
-  { title: "Ball & Boe: Viva Las Vegas", artist: "Michael Ball & Alfie Boe", role: "Line Producer", banner: "mj", category: "tv",
-    director: "Steven McVeigh", company: "Lonesome Pine for Channel 4", format: "HD / 4K", youtube: "" },
+  { title: "Ball & Boe: Viva Las Vegas", artist: "Michael Ball & Alfie Boe", role: "Producer / Line Producer", banner: "mj", category: "tv",
+    director: "Stephen McVeigh", company: "Lonesome Pine for Channel 4", format: "HD / 4K", youtube: "" },
   { title: "Road to a Million", role: "Covid Compliance Officer", banner: "mj", category: "tv",
     company: "Amazon", year: "2021–22", notes: "Wrote covid protocols for a crew travelling worldwide; managed testing, PPE and covid marshals.", youtube: "" },
   { title: "The Only Way Is Essex — Christmas Special", role: "Line Producer", banner: "mj", category: "tv", company: "ITVBe", notes: "TOWIE Christmas special.", youtube: "", query: "TOWIE Christmas special" },
