@@ -130,7 +130,7 @@ window.CREDITS = [
   { title: "Casino Casino", role: "Line Producer", banner: "mj", category: "tv",
     director: "Paul Kirrage", company: "Talent TV / GAG Productions", notes: "20 × 24-minute episodes, plus the original pilot, filmed at The London Studios for Challenge.", youtube: "" },
   { title: "Paradise Masters — Paradise Poker Final, Costa Rica", role: "Line Producer / Producer", banner: "mj", category: "tv",
-    director: "Tom Doherty", company: "Initial / Endemol UK", format: "Digibeta, minicams & DV multicamera",
+    director: "Tom Doherty", company: "Initial / Endemol UK for ESPN", format: "Digibeta, minicams & DV multicamera",
     notes: "The live final of Paradise Poker's online Paradise Masters tournament: the finalists, including well-known poker players, were flown to a studio set up on the beach in Costa Rica. One of the early multicamera poker shoots, cut as 2 × 60-minute programmes for the USA, Canada and the UK. Executive Producer Mike Milne, Producer Mark Robson.",
     youtube: "", query: "Paradise Poker Paradise Masters Costa Rica final table" },
   { title: "Isle of Wight Festival", role: "Line Producer", banner: "mj", category: "tv",
